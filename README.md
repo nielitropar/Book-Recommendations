@@ -567,7 +567,7 @@ We welcome contributions! Here's how to get started:
 ### Development Setup
 ```bash
 # Fork the repository
-git clone https://github.com/yourusername/book-recommendations.git
+git clone https://github.com/nielitropar/book-recommendations.git
 cd book-recommendations
 
 # Create development environment
@@ -703,5 +703,6 @@ black app.py
 [![Status](https://img.shields.io/badge/Status-Online-green)](https://nielitropar-book-recommendations.hf.space/)
 [![Uptime](https://img.shields.io/badge/Uptime-99.9%25-green)](https://nielitropar-book-recommendations.hf.space/)
 [![Users](https://img.shields.io/badge/Active%20Users-1K+-blue)](https://nielitropar-book-recommendations.hf.space/)
+
 
 </div>
