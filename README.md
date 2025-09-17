@@ -638,7 +638,7 @@ black app.py
 
 <div align="center">
 
-**Created with ❤️ by [Lovnish Verma](https://github.com/nielitropar)**
+**Created with ❤️ by [NIELIT CHANDIGARH](https://github.com/nielitropar)**
 
 *NIELIT Chandigarh • Machine Learning Engineer • Book Enthusiast*
 
@@ -706,3 +706,4 @@ black app.py
 
 
 </div>
+
